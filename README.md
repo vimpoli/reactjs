@@ -7,6 +7,7 @@
 - Most popular frontend framework
 - Huge community
 - Job opportunities
+- Always on way data flow
 
 ## Virtual DOM
 
