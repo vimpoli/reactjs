@@ -2,6 +2,7 @@ import React, { useState, useEffect, useRef, Component } from "react";
 import Card from "./Card";
 import ComponentA from "./components/ComponentA";
 import ProductsTable from "./components/ProductsTable";
+import Header from "./components/Header";
 function App() {
   const [count, setCount] = useState(0);
 

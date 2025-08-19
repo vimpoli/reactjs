@@ -1,4 +1,5 @@
 import React, { useEffect, useState } from "react";
+import { Link } from "react-router";
 
 const ProductsTable = () => {
   const [products, setProducts] = useState([]);
@@ -12,7 +13,7 @@ const ProductsTable = () => {
 
   return (
     <div>
-      <table border={1} style={{ borderCollapse: "collapse", width: "100%" }}>
+      <table style={{ borderCollapse: "collapse", width: "100%", marginBottom: "2rem" }}>
         <thead>
           <tr>
             <th style={{ textAlign: "left", padding: "5px" }}>S.No.</th>
@@ -20,6 +21,7 @@ const ProductsTable = () => {
             <th style={{ textAlign: "left", padding: "5px" }}>Brand</th>
             <th style={{ textAlign: "left", padding: "5px" }}>Category</th>
             <th style={{ textAlign: "left", padding: "5px" }}>Price</th>
+            <th style={{ textAlign: "left", padding: "5px" }}>Actions</th>
           </tr>
         </thead>
         <tbody>
@@ -30,6 +32,7 @@ const ProductsTable = () => {
               <td>{product.brand}</td>
               <td>{product.category}</td>
               <td>{product.price}</td>
+              <td><Link to={product.id}>View</Link></td>
             </tr>
           ))}
         </tbody>
