@@ -33,18 +33,34 @@
 - Stateless component: state can not be updated and UI can not be chnaged
 - Hooks
 
+## State
+
+- Object mutable/changeable
+- State is updated on user interaction, event triggers or API calls
+
 ## Hooks
 
 - Special function
 - It enables us to make functional components stateful
 - Using hooks, we can implement state management in functional component
 
-1. useState
-2. useEffect
-3. useRef
+1. useState: local state management
+2. useEffect: side effect
+3. useRef: accessing DOM elements
 4. Custom hooks
 
-## State
+## Lifecycle methods
 
-- Object mutable/changeable
-- State is updated on user interaction, event triggers or API calls
+1. Component create: componentDidMount
+2. Component update: componentDidUpdate
+3. Component delete: componentWillMount
+
+## Props drilling
+
+## Redux
+
+- The core concepts:
+
+1. Store: Stores state data, only one store, to maintain single source of truth
+2. Action: Function that is dispatched on user interaction, event trigger, api call (to change state)
+3. Reducer: Binds store and action, stores state data, responsible for UI transition
